@@ -5,8 +5,6 @@
 This repository contains **five independent projects** illustrating essential concepts in **supervised learning, optimization, and generalization**.  
 Each project combines **theory**, **implementation**, and **experiments** to help understand how machine learning models learn, optimize, and generalize.
 
-**Repository:** [https://github.com/jeremyjrnt/Machine-Learning-1](https://github.com/jeremyjrnt/Machine-Learning-1)
-
 ---
 
 ## **Project 1 — k-Nearest Neighbors (k-NN) Classification**
